@@ -1,0 +1,1 @@
+Le manuel de développeur est disponible [ici](https://github.com/RoboboUPMC2016/RobHub/blob/master/docs/Manuel%20de%20d%C3%A9veloppeur%20-%20RobHub.pdf).
